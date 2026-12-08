@@ -14,3 +14,7 @@ __pycache__/
 
 # Local launcher (the installer writes its own)
 Start Job Finder.command
+
+# OS / tools
+.DS_Store
+.codegraph/
